@@ -1,0 +1,9 @@
+pyelastica>=0.2.0
+numpy>=1.22
+scipy>=1.8
+PyYAML>=6.0
+matplotlib>=3.6
+Pillow>=9.0
+pyparsing>=3.0
+pyvista>=0.43
+imageio>=2.31

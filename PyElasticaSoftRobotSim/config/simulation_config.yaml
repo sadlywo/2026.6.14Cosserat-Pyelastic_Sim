@@ -1,0 +1,40 @@
+simulation:
+  seed: 42
+  final_time: 0.5
+  time_step: 0.0001
+  callback_skip: 25
+  integrator: PositionVerlet
+  progress_bar: false
+  deterministic: true
+
+trajectory:
+  experiment_type: free_motion
+  amplitude: 0.04
+  frequency_hz: 1.0
+  random_force_scale: 0.03
+  multi_frequency_hz: [0.7, 1.9, 3.2]
+  tendon_force: 0.05
+  point_force_node_fraction: 0.82
+  contact_plane_z: -0.02
+  contact_force_magnitude: 0.025
+  contact_force_direction: [1.0, 0.35, 0.0]
+  contact_center_time: 0.75
+  contact_duration: 0.12
+  gravity: [0.0, 0.0, -9.81]
+
+force_sensing:
+  modal_damping_ratio: 0.10
+  dynamic_smoothing_window_s: 0.075
+  observer_tau_s: 0.055
+  observer_beta_scale: 0.25
+  observer_measurement_floor_N: 0.04
+
+dataset:
+  version: dataset-v0.1
+  n_samples: 3
+  output_prefix: soft_robot_case
+  include_visualization: true
+
+logging:
+  level: INFO
+  directory: outputs/logs

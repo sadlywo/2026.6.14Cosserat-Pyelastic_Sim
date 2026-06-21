@@ -1,0 +1,35 @@
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and local machine state
+.env
+.venv/
+venv/
+env/
+*.local
+
+# Logs and generated simulation artifacts
+outputs/**
+!outputs/
+!outputs/README.md
+
+# Local archives are kept for the working copy, not for GitHub
+archive/**
+!archive/
+!archive/README.md
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large binary exports
+*.avi
+*.mp4
+*.mov

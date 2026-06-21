@@ -1,0 +1,19 @@
+rod:
+  length: 0.75
+  radius: 0.010
+  n_elements: 36
+  density: 1080.0
+  youngs_modulus: 1000000.0
+  shear_modulus: 330000.0
+  damping_coefficient: 1.0
+  direction: [0.0, 0.0, 1.0]
+  normal: [0.0, 1.0, 0.0]
+  start: [0.0, 0.0, 0.0]
+
+boundary:
+  base: clamped
+  tip: free
+
+material_notes:
+  robot_family: silicone_continuum_robot
+  calibration_status: conservative_research_default

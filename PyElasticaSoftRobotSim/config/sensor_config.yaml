@@ -1,0 +1,30 @@
+imu:
+  arc_length_positions: [0.2, 0.45, 0.7, 0.95]
+  imu_profile: icm42688p_calibrated
+  gyro_noise_std: 0.00049
+  gyro_bias_initial_std: 0.00087
+  gyro_bias_random_walk_std: 0.00001
+  accel_noise_std: 0.0069
+  accel_low_frequency_drift_std: 0.003
+  orientation_model: ahrs_drift
+  orientation_noise_std: 0.002
+  orientation_drift_initial_std: 0.003
+  orientation_drift_rate_initial_std: 0.00087
+  orientation_drift_rate_random_walk_std: 0.00002
+  orientation_angle_random_walk_std: 0.00025
+  orientation_roll_pitch_correction_tau_s: 6.0
+  orientation_yaw_correction_tau_s: 0.0
+  misalignment_std: 0.015
+  gyro_saturation: 18.0
+  accel_saturation: 60.0
+
+strain:
+  arc_length_positions: [0.15, 0.35, 0.55, 0.75, 0.9]
+  gauge_angles_deg: [0.0, 120.0, 240.0]
+  gauge_radius: 0.010
+  nonlinear_quadratic: 0.08
+  nonlinear_cubic: 0.015
+  torsion_coupling: 0.03
+  hysteresis_alpha: 0.18
+  noise_std: 0.0003
+  saturation: 0.12
